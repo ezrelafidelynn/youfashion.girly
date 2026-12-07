@@ -32,15 +32,15 @@ def cutout(path, tol=28, crop=None):
         W0, H0 = im.size
         im = im.crop((int(crop[0] * W0), int(crop[1] * H0), int(crop[2] * W0), int(crop[3] * H0)))
     w, h = im.size
-    # pixels close to white become candidates; keep only the region connected to the border
-    light = im.convert("L").point(lambda v: 255 if v > 255 - tol else 0)
-    sat = im.convert("HSV").split()[1].point(lambda v: 255 if v < 40 else 0)
-    cand = ImageChops.multiply(light, sat)
-    flood = cand.copy()
-    for seed in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1), (w // 2, 0), (w // 2, h - 1), (0, h // 2), (w - 1, h // 2)]:
-        if flood.getpixel(seed) == 255:
-            ImageDraw.floodfill(flood, seed, 128)
-    bg = flood.point(lambda v: 255 if v == 128 else 0)
+    # flood-fill the background from many border points (works for white or flat pastel backgrounds)
+    work = im.copy()
+    S = (1, 254, 3)
+    step = max(w, h) // 24
+    seeds = [(x, 0) for x in range(0, w, step)] + [(x, h - 1) for x in range(0, w, step)] +             [(0, y) for y in range(0, h, step)] + [(w - 1, y) for y in range(0, h, step)]
+    for sd in seeds:
+        if work.getpixel(sd) != S:
+            ImageDraw.floodfill(work, sd, S, thresh=tol)
+    bg = Image.eval(ImageChops.difference(work, Image.new("RGB", (w, h), S)).convert("L"), lambda v: 255 if v == 0 else 0)
     alpha = ImageChops.invert(bg)
     alpha = keep_main_blobs(alpha)
     alpha = alpha.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.6))
@@ -55,11 +55,10 @@ def keep_main_blobs(mask, min_share=0.12):
     work, comps, label = small.copy(), [], 1
     for y in range(h):
         for x in range(w):
-            if work.getpixel((x, y)) == 255:
+            if label < 250 and work.getpixel((x, y)) == 255:
                 ImageDraw.floodfill(work, (x, y), label)
                 area = work.histogram()[label]
                 comps.append((area, label)); label += 1
-                if label == 255: break
     if not comps:
         return mask
     big = max(a for a, _ in comps)
@@ -181,7 +180,20 @@ if __name__ == "__main__":
         print(build(p, a.image, head, pal, W, H, ROOT / f"posts/{a.no:02d}_{tag}.jpg", [float(v) for v in a.crop.split(",")] if a.crop else None))
 
 
-def build_classic(p, img_path, headline, palette, W, H, out, crop=None):
+def photo_card(path, crop=None, radius=36):
+    """Fallback when the background can't be removed: the real photo with rounded corners."""
+    im = Image.open(path).convert("RGB")
+    if crop:
+        W0, H0 = im.size
+        im = im.crop((int(crop[0] * W0), int(crop[1] * H0), int(crop[2] * W0), int(crop[3] * H0)))
+    im = im.convert("RGBA")
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius * im.width // 600, fill=255)
+    im.putalpha(m)
+    return im
+
+
+def build_classic(p, img_path, headline, palette, W, H, out, crop=None, nocut=False):
     """Layout matching the reference post: big centered #N, product, bold name line, handle bottom-right."""
     c1, c2, ink = PALETTES[palette]
     canvas = gradient((W, H), c1, c2).convert("RGBA")
@@ -192,8 +204,8 @@ def build_classic(p, img_path, headline, palette, W, H, out, crop=None):
     bd.ellipse([W * 0.50, cy - H * 0.13, W * 0.86, cy + H * 0.07], fill=ink + (40,))
     bd.ellipse([W * 0.16, cy - H * 0.02, W * 0.40, cy + H * 0.14], fill=ink + (28,))
     pass  # no blobs
-    prod = cutout(img_path, crop=crop)
-    prod.thumbnail((int(W * 0.62), int(H * 0.36)))
+    prod = photo_card(img_path, crop) if nocut else cutout(img_path, crop=crop)
+    prod.thumbnail((int(W * 0.62), int(H * 0.36)) if not nocut else (int(W * 0.56), int(H * 0.34)))
     px, py = (W - prod.width) // 2, cy - prod.height // 2
     canvas.alpha_composite(prod, (px, py))
     d = ImageDraw.Draw(canvas)

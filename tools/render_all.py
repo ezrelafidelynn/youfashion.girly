@@ -1,0 +1,35 @@
+"""Render every product in Style B (IG 4:5 + TikTok 9:16). Edit JOBS to change photo/crop/headline."""
+import json, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import make_post as m
+
+ROOT = Path(__file__).resolve().parents[1]
+# no: (raw image, headline, crop fractions or None, nocut)
+JOBS = {
+    1: ("1_1", "Dr.Althea 345 Relief Cream is THAT GIRL", [0, 0.12, 0.55, 1], False),
+    2: ("2_0", "Vaseline Gluta-Hya serum is THAT GIRL", [0, 0.2, 1, 0.86], False),
+    3: ("3_0", "Pond's Bright Miracle foam is THAT GIRL", None, True),
+    4: ("4_0", "barenbliss Bloomvegan cushion is THAT GIRL", None, True),
+    5: ("5_0", "Dyson Airwrap is THAT GIRL", [0.38, 0.2, 1, 1], False),
+    6: ("6_0", "Medicube AGE-R Booster Pro is THAT GIRL", None, True),
+    7: ("7_0", "SOME BY MI Yuja Niacin set is THAT GIRL", [0, 0.12, 0.7, 0.92], False),
+    8: ("8_0", "LANEIGE Water Bank serum is THAT GIRL", [0.15, 0.1, 0.45, 1], False),
+    9: ("9_0", "Kin + Ally yoga mat is THAT GIRL", [0, 0.15, 0.5, 0.75], False),
+    10: ("10_0", "En-Ji Miryun bag is THAT GIRL", None, False),
+    11: ("11_0", "Coquette ribbon cardigan is THAT GIRL", [0, 0.08, 1, 1], False),
+    12: ("12_0", "Margaret Ballet Flats are THAT GIRL", None, False),
+    13: ("13_1", "Soft girl ruffle dress is THAT GIRL", None, True),
+    14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
+}
+
+if __name__ == "__main__":
+    prods = {p["no"]: p for p in json.loads((ROOT / "site/products.json").read_text(encoding="utf-8"))}
+    only = {int(a) for a in sys.argv[1:]} or set(JOBS)
+    for no in sorted(only):
+        raw, head, crop, nocut = JOBS[no]
+        p = prods[no]
+        pal = m.CAT_PALETTE[p["category"]]
+        for W, H, tag in [(1080, 1350, "ig"), (1080, 1920, "tiktok")]:
+            m.build_classic(p, ROOT / f"assets/raw/{raw}.jpg", head, pal, W, H, ROOT / f"posts/{no:02d}_{tag}.jpg", crop, nocut)
+        print("rendered", no)
