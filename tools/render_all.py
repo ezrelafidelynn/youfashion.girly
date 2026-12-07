@@ -20,6 +20,11 @@ JOBS = {
     11: ("11_0", "Coquette ribbon cardigan is THAT GIRL", [0, 0.08, 1, 1], False),
     12: ("12_0", "Margaret Ballet Flats are THAT GIRL", None, False),
     13: ("13_1", "Soft girl ruffle dress is THAT GIRL", None, True),
+    15: ("15_0", "Dr.Althea Vitamin C serum is THAT GIRL", None, True),
+    16: ("16_0", "Dr.Althea Aqua Glowing sunscreen is THAT GIRL", None, True),
+    17: ("17_0", "Dr.Althea 147 Barrier Cream is THAT GIRL", None, True),
+    18: ("18_0", "Dr.Althea 345 Relief Mist is THAT GIRL", None, True),
+    19: ("19_0", "Dyson Supersonic is THAT GIRL", [0.36, 0.08, 1, 1], False),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

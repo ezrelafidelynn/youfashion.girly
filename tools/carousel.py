@@ -13,8 +13,11 @@ from render_all import JOBS
 ROOT = Path(__file__).resolve().parents[1]
 CAROUSELS = [
     {"slug": "kpop-idol-skincare", "palette": "blush", "kicker": "K-POP IDOL EDITION",
-     "title": "Skincare yang beneran dipakai idol favoritmu", "sub": "Wonyoung · Jennie · Tzuyu · Hearts2Hearts",
+     "title": "Skincare yang dipakai idol favoritmu", "sub": "Wonyoung · Jennie · Tzuyu · Hearts2Hearts",
      "products": [1, 2, 3, 4]},
+    {"slug": "wonyoung-routine", "palette": "blush", "kicker": "IDOL ROUTINE · IVE",
+     "title": "Wonyoung skincare & hair routine", "sub": "Dr.Althea (her brand) + Dyson, semua dari official store",
+     "products": [15, 16, 1, 17, 18, 5, 19]},
     {"slug": "wonyoungism", "palette": "lavender", "kicker": "WONYOUNGISM",
      "title": "Wonyoung-core starter pack", "sub": "Rambut, kulit & wellness ala princess",
      "products": [5, 6, 7, 8, 9]},

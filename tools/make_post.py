@@ -146,7 +146,7 @@ def build(p, img_path, headline, palette, W, H, out, crop=None):
     yy = card_top + 34
     stars(d, pad + 10, yy, p["rating"], 40, ink)
     f_small = font("segoeuib.ttf", 30)
-    d.text((pad + 10 + 5 * 46 + 16, yy + 2), f"{p['rating']} · {p['sold']} terjual", font=f_small, fill=(90, 80, 96))
+    d.text((pad + 10 + 5 * 46 + 16, yy + 2), f"{p['rating']:.1f} · {p['sold']} terjual", font=f_small, fill=(90, 80, 96))
     yy += 70
     f_body = font("segoeui.ttf", 38)
     for ln in wrap(d, p["blurb"], f_body, W - 2 * pad - 20)[:3]:
@@ -219,7 +219,7 @@ def build_classic(p, img_path, headline, palette, W, H, out, crop=None, nocut=Fa
     y += 18
     stars(d, (W - (5 * 46)) / 2 - 60, y, p["rating"], 40, ink)
     f_small = font("segoeuib.ttf", 30)
-    d.text(((W - (5 * 46)) / 2 + 190, y + 2), f"{p['rating']}", font=f_small, fill=ink)
+    d.text(((W - (5 * 46)) / 2 + 190, y + 2), f"{p['rating']:.1f}", font=f_small, fill=ink)
     y += 62
     f_body = font("segoeui.ttf", 34)
     for ln in wrap(d, p["blurb"], f_body, W - 200)[:2]:
