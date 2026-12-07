@@ -6,9 +6,9 @@
     "idol": "IVE Jang Wonyoung (Dr.Althea global ambassador, 2026)",
     "shop": "Dr.Althea Indonesia Official Store",
     "price": 305500,
-    "rating": 4.9,
+    "rating": 5,
     "sold": "10RB+",
-    "blurb": "Tekstur ringan, cepat meresap, rating 4.9 dari ribuan pembeli",
+    "blurb": "Menenangkan kemerahan dan bekas jerawat, teksturnya ringan dan cepat meresap. Cocok buat kulit berjerawat, sensitif, kombinasi sampai kering.",
     "link": "https://s.shopee.co.id/4Vex30hArE",
     "thumbnail": "",
     "images": [
@@ -18,9 +18,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-822wi-mnkwgcgvpzphec"
     ],
     "title": "Dr.Althea 345 Relief Cream",
-    "why": "Tekstur ringan, cepat meresap, rating 4.9 dari ribuan pembeli",
-    "use": "Menenangkan kemerahan & bekas jerawat, melembapkan",
-    "forWho": "Kulit berjerawat, sensitif, kombinasi & kering"
+    "comment": "Menenangkan kemerahan dan bekas jerawat, teksturnya ringan dan cepat meresap. Cocok buat kulit berjerawat, sensitif, kombinasi sampai kering.",
+    "reviews": "3,7RB"
   },
   {
     "no": 2,
@@ -31,7 +30,7 @@
     "price": 145600,
     "rating": 4.9,
     "sold": "10RB+",
-    "blurb": "Isi 3 x 330ml, hemat & tidak lengket",
+    "blurb": "Bikin kulit badan lebih cerah dan lembap tanpa lengket. Isi 3 x 330ml, pas buat kulit badan yang kusam, kering atau belang.",
     "link": "https://s.shopee.co.id/3g5q2wbsto",
     "thumbnail": "",
     "images": [
@@ -42,9 +41,8 @@
       "https://down-id.img.susercontent.com/file/id-11134201-81ztl-mvprsg5jnnye9b"
     ],
     "title": "Vaseline Gluta-Hya Body Serum",
-    "why": "Isi 3 x 330ml, hemat & tidak lengket",
-    "use": "Mencerahkan dan melembapkan kulit badan",
-    "forWho": "Kulit badan kusam, kering, belang"
+    "comment": "Bikin kulit badan lebih cerah dan lembap tanpa lengket. Isi 3 x 330ml, pas buat kulit badan yang kusam, kering atau belang.",
+    "reviews": "117,9RB"
   },
   {
     "no": 3,
@@ -55,7 +53,7 @@
     "price": 136900,
     "rating": 4.9,
     "sold": "10RB+",
-    "blurb": "Paket isi 3, busanya lembut tapi bersih maksimal",
+    "blurb": "Busanya lembut tapi membersihkan maksimal, bantu meratakan warna kulit. Cocok buat kulit kusam, normal sampai berminyak.",
     "link": "https://s.shopee.co.id/30q9Fj90wI",
     "thumbnail": "",
     "images": [
@@ -66,9 +64,8 @@
       "https://down-id.img.susercontent.com/file/id-11134201-81ztk-mrjx2xajmmtc28"
     ],
     "title": "Pond's Bright Miracle Facial Foam",
-    "why": "Paket isi 3, busanya lembut tapi bersih maksimal",
-    "use": "Membersihkan wajah & bantu meratakan warna kulit",
-    "forWho": "Kulit kusam, normal sampai berminyak"
+    "comment": "Busanya lembut tapi membersihkan maksimal, bantu meratakan warna kulit. Cocok buat kulit kusam, normal sampai berminyak.",
+    "reviews": "15,8RB"
   },
   {
     "no": 4,
@@ -79,7 +76,7 @@
     "price": 162800,
     "rating": 4.9,
     "sold": "10RB+",
-    "blurb": "Cushion + bedak dalam satu, tahan lama, SPF 35",
+    "blurb": "Cushion dan bedak dalam satu, semi-matte, tahan lama dan ada SPF 35. Pas buat kulit normal sampai berminyak yang aktif seharian.",
     "link": "https://s.shopee.co.id/LpO4pf60E",
     "thumbnail": "",
     "images": [
@@ -89,9 +86,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mf7ykhwm2akudd"
     ],
     "title": "barenbliss Bloomvegan 2-in-1 Cushion",
-    "why": "Cushion + bedak dalam satu, tahan lama, SPF 35",
-    "use": "Base makeup semi-matte, coverage medium-tinggi",
-    "forWho": "Kulit normal sampai berminyak, buat yang aktif seharian"
+    "comment": "Cushion dan bedak dalam satu, semi-matte, tahan lama dan ada SPF 35. Pas buat kulit normal sampai berminyak yang aktif seharian.",
+    "reviews": "5,1RB"
   },
   {
     "no": 5,
@@ -102,7 +98,7 @@
     "price": 12999000,
     "rating": 4.9,
     "sold": "480",
-    "blurb": "6 attachment dalam satu alat, tanpa panas berlebih",
+    "blurb": "Bisa curly, blow-out dan lurus dalam satu alat tanpa panas berlebih. Aman buat semua jenis rambut, apalagi rambut yang gampang rusak.",
     "link": "https://s.shopee.co.id/5VXUEL81uf",
     "thumbnail": "",
     "images": [
@@ -112,9 +108,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-81ztc-mf3wroee483zc2"
     ],
     "title": "Dyson Airwrap Coanda2x",
-    "why": "6 attachment dalam satu alat, tanpa panas berlebih",
-    "use": "Curly, blow-out & lurus tanpa catok panas",
-    "forWho": "Semua jenis rambut, terutama rambut mudah rusak"
+    "comment": "Bisa curly, blow-out dan lurus dalam satu alat tanpa panas berlebih. Aman buat semua jenis rambut, apalagi rambut yang gampang rusak.",
+    "reviews": "133"
   },
   {
     "no": 6,
@@ -125,7 +120,7 @@
     "price": 2535000,
     "rating": 4.9,
     "sold": "1RB+",
-    "blurb": "Device skincare viral Korea, 6 mode dalam satu alat",
+    "blurb": "Device skincare Korea dengan 6 mode, bantu serum meresap dan kulit tampak kencang dan glowing. Buat semua jenis kulit yang mau perawatan ala klinik di rumah.",
     "link": "https://s.shopee.co.id/AUwABXB3wJ",
     "thumbnail": "",
     "images": [
@@ -135,9 +130,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-7ra0j-mcrldhljliut50"
     ],
     "title": "Medicube AGE-R Booster Pro",
-    "why": "Device skincare viral Korea, 6 mode dalam satu alat",
-    "use": "Bantu serum meresap, kulit tampak kencang & glowing",
-    "forWho": "Semua jenis kulit, yang mau perawatan ala klinik di rumah"
+    "comment": "Device skincare Korea dengan 6 mode, bantu serum meresap dan kulit tampak kencang dan glowing. Buat semua jenis kulit yang mau perawatan ala klinik di rumah.",
+    "reviews": "387"
   },
   {
     "no": 7,
@@ -148,7 +142,7 @@
     "price": 550649,
     "rating": 4.9,
     "sold": "10RB+",
-    "blurb": "4 step lengkap: toner, serum, cream & cleanser",
+    "blurb": "4 step lengkap dari cleanser sampai cream untuk mencerahkan kulit kusam dan noda hitam. Cocok buat kulit normal sampai kombinasi.",
     "link": "https://s.shopee.co.id/2BH2GEjc8p",
     "thumbnail": "",
     "images": [
@@ -159,9 +153,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-7r98w-ltz2teb2naegdc"
     ],
     "title": "SOME BY MI Yuja Niacin Set",
-    "why": "4 step lengkap: toner, serum, cream & cleanser",
-    "use": "Mencerahkan kulit kusam & noda hitam",
-    "forWho": "Kulit kusam, normal sampai kombinasi"
+    "comment": "4 step lengkap dari cleanser sampai cream untuk mencerahkan kulit kusam dan noda hitam. Cocok buat kulit normal sampai kombinasi.",
+    "reviews": "15,2RB"
   },
   {
     "no": 8,
@@ -172,7 +165,7 @@
     "price": 645000,
     "rating": 4.9,
     "sold": "9RB+",
-    "blurb": "Hidrasi dalam, makeup jadi lebih menempel",
+    "blurb": "Hidrasi dalam yang memperkuat skin barrier, makeup jadi lebih nempel. Paling pas buat kulit kering dan dehidrasi.",
     "link": "https://s.shopee.co.id/8fUW0AcwOL",
     "thumbnail": "",
     "images": [
@@ -183,9 +176,8 @@
       "https://down-id.img.susercontent.com/file/sg-11134301-8260i-mjf3o7b54qgz78"
     ],
     "title": "LANEIGE Water Bank Blue Hyaluronic Serum",
-    "why": "Hidrasi dalam, makeup jadi lebih menempel",
-    "use": "Melembapkan & memperkuat skin barrier",
-    "forWho": "Kulit kering, dehidrasi, semua jenis kulit"
+    "comment": "Hidrasi dalam yang memperkuat skin barrier, makeup jadi lebih nempel. Paling pas buat kulit kering dan dehidrasi.",
+    "reviews": "3,3RB"
   },
   {
     "no": 9,
@@ -194,9 +186,9 @@
     "idol": "",
     "shop": "Kin + Ally Official Shop",
     "price": 898000,
-    "rating": 4.9,
+    "rating": 5,
     "sold": "5RB+",
-    "blurb": "Anti slip walau berkeringat, empuk 5mm",
+    "blurb": "Tetap anti slip walau berkeringat, empuk 5mm buat yoga dan pilates. Cocok dari pemula sampai yang rutin olahraga.",
     "link": "https://s.shopee.co.id/40igRbDTT4",
     "thumbnail": "",
     "images": [
@@ -206,9 +198,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-8224q-mjxhiom26j2d6e"
     ],
     "title": "Kin + Ally GripPRO Yoga Mat 5mm",
-    "why": "Anti slip walau berkeringat, empuk 5mm",
-    "use": "Matras yoga & pilates di rumah atau studio",
-    "forWho": "Pemula sampai rutin olahraga"
+    "comment": "Tetap anti slip walau berkeringat, empuk 5mm buat yoga dan pilates. Cocok dari pemula sampai yang rutin olahraga.",
+    "reviews": "1,5RB"
   },
   {
     "no": 10,
@@ -219,7 +210,7 @@
     "price": 341100,
     "rating": 4.9,
     "sold": "9RB+",
-    "blurb": "Desain quilted elegan, ada strap rantai",
+    "blurb": "Quilted elegan dengan strap rantai, bisa dipakai di bahu atau diselempang. Pas buat kuliah, kerja sampai hangout.",
     "link": "https://s.shopee.co.id/6VQ1QDFrG4",
     "thumbnail": "",
     "images": [
@@ -229,9 +220,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-81zte-muik107oa48z05"
     ],
     "title": "En-Ji Miryun Slingbag",
-    "why": "Desain quilted elegan, ada strap rantai",
-    "use": "Tas bahu atau selempang harian",
-    "forWho": "Gaya feminin, kuliah, kerja & hangout"
+    "comment": "Quilted elegan dengan strap rantai, bisa dipakai di bahu atau diselempang. Pas buat kuliah, kerja sampai hangout.",
+    "reviews": "3,1RB"
   },
   {
     "no": 11,
@@ -242,7 +232,7 @@
     "price": 158900,
     "rating": 4.9,
     "sold": "2RB+",
-    "blurb": "Detail pita, rajutan lembut & tidak gatal",
+    "blurb": "Rajutan lembut dengan detail pita yang manis dan nggak gatal. Outer andalan buat gaya coquette dan ruangan ber-AC.",
     "link": "https://s.shopee.co.id/5fquQgbNxw",
     "thumbnail": "",
     "images": [
@@ -252,9 +242,8 @@
       "https://down-id.img.susercontent.com/file/sg-11134201-824j1-mpf9a0movdvy58"
     ],
     "title": "KOUYOO Coquette Ribbon Cardigan",
-    "why": "Detail pita, rajutan lembut & tidak gatal",
-    "use": "Outer manis buat outfit harian",
-    "forWho": "Gaya coquette / soft girl, cuaca ber-AC"
+    "comment": "Rajutan lembut dengan detail pita yang manis dan nggak gatal. Outer andalan buat gaya coquette dan ruangan ber-AC.",
+    "reviews": "721"
   },
   {
     "no": 12,
@@ -263,9 +252,9 @@
     "idol": "",
     "shop": "ZYTA Shop (Shopee Mall)",
     "price": 309000,
-    "rating": 4.9,
+    "rating": 5,
     "sold": "478",
-    "blurb": "Mesh dengan detail mutiara, empuk dipakai lama",
+    "blurb": "Mesh dengan detail mutiara, empuk dipakai jalan seharian. Cocok buat gaya balletcore ke kampus atau kantor.",
     "link": "https://s.shopee.co.id/3g5q314n9Z",
     "thumbnail": "",
     "images": [
@@ -275,9 +264,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-81zto-mtnj45qruz2c26"
     ],
     "title": "ZYTADELIA Margaret Ballet Flats",
-    "why": "Mesh dengan detail mutiara, empuk dipakai lama",
-    "use": "Flat shoes buat jalan seharian",
-    "forWho": "Gaya balletcore, kampus & kantor"
+    "comment": "Mesh dengan detail mutiara, empuk dipakai jalan seharian. Cocok buat gaya balletcore ke kampus atau kantor.",
+    "reviews": "146"
   },
   {
     "no": 13,
@@ -288,7 +276,7 @@
     "price": 196000,
     "rating": 4.9,
     "sold": "888",
-    "blurb": "Layer ruffle, lengan panjang, jatuhnya cantik",
+    "blurb": "Ruffle berlapis dengan lengan panjang, jatuhnya cantik buat acara atau kondangan. Aman juga dipadu hijab.",
     "link": "https://s.shopee.co.id/3B9ZS6ogzH",
     "thumbnail": "",
     "images": [
@@ -298,9 +286,8 @@
       "https://down-id.img.susercontent.com/file/id-11134201-81ztf-mtdkok4vqars73"
     ],
     "title": "Soft Girl Ruffle Long Dress",
-    "why": "Layer ruffle, lengan panjang, jatuhnya cantik",
-    "use": "Dress buat acara, kondangan atau foto",
-    "forWho": "Gaya soft girl, cocok untuk hijab juga"
+    "comment": "Ruffle berlapis dengan lengan panjang, jatuhnya cantik buat acara atau kondangan. Aman juga dipadu hijab.",
+    "reviews": "370"
   },
   {
     "no": 14,
@@ -311,7 +298,7 @@
     "price": 72000,
     "rating": 4.8,
     "sold": "10RB+",
-    "blurb": "Bahan stretch nyaman, rating 4.8 dari 10RB+ terjual",
+    "blurb": "Atasan basic berbahan stretch yang nyaman dan gampang di-mix & match. Paling cakep dipadu celana atau rok high-waist.",
     "link": "https://s.shopee.co.id/30q9FnSMjt",
     "thumbnail": "",
     "images": [
@@ -321,9 +308,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-7rbka-m6o6ii6zdf6120"
     ],
     "title": "Elavoz Lara Long Crop Tee",
-    "why": "Bahan stretch nyaman, rating 4.8 dari 10RB+ terjual",
-    "use": "Atasan basic buat mix & match",
-    "forWho": "Semua gaya, pas dipadu high-waist"
+    "comment": "Atasan basic berbahan stretch yang nyaman dan gampang di-mix & match. Paling cakep dipadu celana atau rok high-waist.",
+    "reviews": "3,1RB"
   },
   {
     "no": 15,
@@ -334,7 +320,7 @@
     "price": 286000,
     "rating": 5,
     "sold": "1RB+",
-    "blurb": "Vitamin C yang lembut, tidak perih",
+    "blurb": "Vitamin C yang lembut dan nggak perih, mencerahkan kulit kusam dan noda hitam. Aman buat kulit sensitif juga.",
     "link": "https://s.shopee.co.id/30q9HyQd5W",
     "thumbnail": "",
     "images": [
@@ -344,9 +330,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-822wk-mnuzn6ma0ow144"
     ],
     "title": "Dr.Althea Vitamin C Boosting Serum",
-    "why": "Vitamin C yang lembut, tidak perih",
-    "use": "Mencerahkan kulit kusam & noda hitam",
-    "forWho": "Kulit kusam, termasuk kulit sensitif"
+    "comment": "Vitamin C yang lembut dan nggak perih, mencerahkan kulit kusam dan noda hitam. Aman buat kulit sensitif juga.",
+    "reviews": "439"
   },
   {
     "no": 16,
@@ -357,7 +342,7 @@
     "price": 243200,
     "rating": 5,
     "sold": "207",
-    "blurb": "SPF 50+ PA++++, dewy tanpa white cast",
+    "blurb": "SPF 50+ PA++++ yang dewy tanpa white cast, kulit jadi glowing. Cocok buat kulit normal sampai kering dan enak sebelum makeup.",
     "link": "https://s.shopee.co.id/6q2rr1ZLCj",
     "thumbnail": "",
     "images": [
@@ -367,9 +352,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-822wk-mnv36je3u6me62"
     ],
     "title": "Dr.Althea Aqua Glowing Sunscreen",
-    "why": "SPF 50+ PA++++, dewy tanpa white cast",
-    "use": "Melindungi dari UV sambil bikin kulit glowing",
-    "forWho": "Kulit normal sampai kering, cocok sebelum makeup"
+    "comment": "SPF 50+ PA++++ yang dewy tanpa white cast, kulit jadi glowing. Cocok buat kulit normal sampai kering dan enak sebelum makeup.",
+    "reviews": "50"
   },
   {
     "no": 17,
@@ -380,7 +364,7 @@
     "price": 305500,
     "rating": 5,
     "sold": "555",
-    "blurb": "Krim pemulih yang menenangkan dalam semalam",
+    "blurb": "Krim pemulih yang memperkuat skin barrier dan melembapkan semalaman. Buat kulit kering, sensitif atau yang barrier-nya lagi rusak.",
     "link": "https://s.shopee.co.id/9fN3EEjFNz",
     "thumbnail": "",
     "images": [
@@ -390,9 +374,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-81ztc-muu6etybz3ly05"
     ],
     "title": "Dr.Althea 147 Barrier Cream",
-    "why": "Krim pemulih yang menenangkan dalam semalam",
-    "use": "Memperkuat skin barrier & melembapkan",
-    "forWho": "Kulit kering, sensitif, barrier rusak"
+    "comment": "Krim pemulih yang memperkuat skin barrier dan melembapkan semalaman. Buat kulit kering, sensitif atau yang barrier-nya lagi rusak.",
+    "reviews": "112"
   },
   {
     "no": 18,
@@ -403,7 +386,7 @@
     "price": 273000,
     "rating": 5,
     "sold": "1RB+",
-    "blurb": "Mist 2 lapis: cream + essence, segar dipakai kapan aja",
+    "blurb": "Mist 2 lapis cream dan essence buat melembapkan dan menenangkan kulit di siang hari. Cocok buat semua jenis kulit, termasuk berjerawat.",
     "link": "https://s.shopee.co.id/3B9ZUIQlDg",
     "thumbnail": "",
     "images": [
@@ -414,9 +397,8 @@
       "https://down-id.img.susercontent.com/file/id-11134207-81ztj-mt54zar274eca0"
     ],
     "title": "Dr.Althea 345 Relief Cream Mist",
-    "why": "Mist 2 lapis: cream + essence, segar dipakai kapan aja",
-    "use": "Melembapkan & menenangkan kulit di siang hari",
-    "forWho": "Semua jenis kulit, termasuk berjerawat"
+    "comment": "Mist 2 lapis cream dan essence buat melembapkan dan menenangkan kulit di siang hari. Cocok buat semua jenis kulit, termasuk berjerawat.",
+    "reviews": "230"
   },
   {
     "no": 19,
@@ -427,7 +409,7 @@
     "price": 9799000,
     "rating": 4.8,
     "sold": "46",
-    "blurb": "Lebih ringan & kecil, tetap kuat dan cepat",
+    "blurb": "Lebih ringan dan kecil tapi tetap cepat, rambut kering tanpa panas ekstrem. Cocok buat semua jenis rambut, terutama yang kering dan frizzy.",
     "link": "https://s.shopee.co.id/AKck1TPsMB",
     "thumbnail": "",
     "images": [
@@ -437,8 +419,7 @@
       "https://down-id.img.susercontent.com/file/id-11134207-7ra0t-mc0ey8tvw823bc"
     ],
     "title": "Dyson Supersonic r Hair Dryer",
-    "why": "Lebih ringan & kecil, tetap kuat dan cepat",
-    "use": "Mengeringkan rambut cepat tanpa panas ekstrem",
-    "forWho": "Semua jenis rambut, terutama rambut kering & frizzy"
+    "comment": "Lebih ringan dan kecil tapi tetap cepat, rambut kering tanpa panas ekstrem. Cocok buat semua jenis rambut, terutama yang kering dan frizzy.",
+    "reviews": "12"
   }
 ]
