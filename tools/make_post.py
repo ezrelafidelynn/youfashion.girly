@@ -200,30 +200,40 @@ def build_classic(p, img_path, headline, palette, W, H, out, crop=None, nocut=Fa
     # two soft blobs behind the product, like the reference
     blobs = Image.new("RGBA", (W, H), (255, 255, 255, 0))
     bd = ImageDraw.Draw(blobs)
-    cy = int(H * 0.47)
+    tall = H > 1500
+    cy = int(H * (0.42 if tall else 0.36))
     bd.ellipse([W * 0.50, cy - H * 0.13, W * 0.86, cy + H * 0.07], fill=ink + (40,))
     bd.ellipse([W * 0.16, cy - H * 0.02, W * 0.40, cy + H * 0.14], fill=ink + (28,))
     pass  # no blobs
     prod = photo_card(img_path, crop) if nocut else cutout(img_path, crop=crop)
-    prod.thumbnail((int(W * 0.62), int(H * 0.36)) if not nocut else (int(W * 0.56), int(H * 0.34)))
+    prod.thumbnail((int(W * 0.62), int(H * (0.34 if tall else 0.33))) if not nocut else (int(W * 0.56), int(H * (0.32 if tall else 0.31))))
     px, py = (W - prod.width) // 2, cy - prod.height // 2
     canvas.alpha_composite(prod, (px, py))
     d = ImageDraw.Draw(canvas)
     f_num = font("segoeuib.ttf", 120)
     num = f"#{p['no']}"
-    d.text(((W - d.textlength(num, font=f_num)) / 2, int(H * 0.11)), num, font=f_num, fill=ink)
-    f_head = font("segoeuib.ttf", 62)
-    y = int(H * 0.69)
-    for ln in wrap(d, headline, f_head, W - 160)[:3]:
-        d.text(((W - d.textlength(ln, font=f_head)) / 2, y), ln, font=f_head, fill=ink); y += 74
-    y += 18
+    d.text(((W - d.textlength(num, font=f_num)) / 2, int(H * (0.09 if tall else 0.05))), num, font=f_num, fill=ink)
+    f_head = font("segoeuib.ttf", 58)
+    y = cy + int(H * (0.19 if tall else 0.185))
+    for ln in wrap(d, p.get("title", headline), f_head, W - 160)[:2]:
+        d.text(((W - d.textlength(ln, font=f_head)) / 2, y), ln, font=f_head, fill=ink); y += 68
+    y += 10
     stars(d, (W - (5 * 46)) / 2 - 60, y, p["rating"], 40, ink)
     f_small = font("segoeuib.ttf", 30)
     d.text(((W - (5 * 46)) / 2 + 190, y + 2), f"{p['rating']:.1f}", font=f_small, fill=ink)
-    y += 62
-    f_body = font("segoeui.ttf", 34)
-    for ln in wrap(d, p["blurb"], f_body, W - 200)[:2]:
-        d.text(((W - d.textlength(ln, font=f_body)) / 2, y), ln, font=f_body, fill=(70, 58, 76)); y += 46
+    y += 64
+    f_lbl, f_body = font("segoeuib.ttf", 31), font("segoeui.ttf", 31)
+    x0 = 110
+    for lbl, key in [("Kenapa bagus:", "why"), ("Fungsinya:", "use"), ("Cocok untuk:", "forWho")]:
+        txt = p.get(key, "")
+        if not txt:
+            continue
+        lw = d.textlength(lbl + " ", font=f_lbl)
+        d.text((x0, y), lbl, font=f_lbl, fill=ink)
+        lines = wrap(d, txt, f_body, W - 2 * x0 - lw)
+        for i, ln in enumerate(lines[:2]):
+            d.text((x0 + lw, y), ln, font=f_body, fill=(70, 58, 76)); y += 42
+        y += 8
     f_wm = font("segoeui.ttf", 32)
     wm = "@yourfashion.girly"
     d.text((W - 60 - d.textlength(wm, font=f_wm), H - 80), wm, font=f_wm, fill=ink)

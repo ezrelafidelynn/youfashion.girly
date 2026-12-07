@@ -104,9 +104,9 @@ function open(no){
   $("#dlgBody").innerHTML = `
     <button class="close" aria-label="Tutup" onclick="dlg.close()">✕</button>
     <div class="gallery">${[p.thumbnail, ...p.images].filter(Boolean).map(u => `<img src="${esc(u)}" alt="">`).join("")}</div>
-    <h2>#${p.no} ${esc(p.name)}</h2>
+    <h2>#${p.no} ${esc(p.title || p.name)}</h2>
     <div><span class="stars">${stars(p.rating)}</span> ${p.rating} · ${esc(p.sold)} terjual</div>
-    <p>${esc(p.blurb)}</p>
+    ${p.why ? `<p><b>Kenapa bagus:</b> ${esc(p.why)}<br><b>Fungsinya:</b> ${esc(p.use)}<br><b>Cocok untuk:</b> ${esc(p.forWho)}</p>` : `<p>${esc(p.blurb)}</p>`}
     <div class="meta">Toko: ${esc(p.shop)} · ${rp(p.price)}</div>
     <a class="buy" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">Beli di Shopee →</a>`;
   $("#dlg").showModal();
