@@ -116,7 +116,7 @@ def build(p, img_path, headline, palette, W, H, out, crop=None):
     r = int(min(W * 0.40, prod_h * 0.62))
     cx, cy = W // 2, top_area + prod_h // 2
     sd.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 150))
-    canvas = Image.alpha_composite(canvas, stage.filter(ImageFilter.GaussianBlur(6)))
+    pass  # no stage circle
 
     # product cut-out + contact shadow
     prod = cutout(img_path, crop=crop)
@@ -124,7 +124,7 @@ def build(p, img_path, headline, palette, W, H, out, crop=None):
     px, py = (W - prod.width) // 2, cy - prod.height // 2
     sh = Image.new("RGBA", (W, H), (60, 40, 70, 0))
     ImageDraw.Draw(sh).ellipse([px + prod.width * 0.12, py + prod.height - 18, px + prod.width * 0.88, py + prod.height + 22], fill=(60, 40, 70, 70))
-    canvas = Image.alpha_composite(canvas, sh.filter(ImageFilter.GaussianBlur(14)))
+    pass  # no shadow
     canvas.alpha_composite(prod, (px, py))
     d = ImageDraw.Draw(canvas)
 
@@ -191,7 +191,7 @@ def build_classic(p, img_path, headline, palette, W, H, out, crop=None):
     cy = int(H * 0.47)
     bd.ellipse([W * 0.50, cy - H * 0.13, W * 0.86, cy + H * 0.07], fill=ink + (40,))
     bd.ellipse([W * 0.16, cy - H * 0.02, W * 0.40, cy + H * 0.14], fill=ink + (28,))
-    canvas = Image.alpha_composite(canvas, blobs.filter(ImageFilter.GaussianBlur(4)))
+    pass  # no blobs
     prod = cutout(img_path, crop=crop)
     prod.thumbnail((int(W * 0.62), int(H * 0.36)))
     px, py = (W - prod.width) // 2, cy - prod.height // 2
