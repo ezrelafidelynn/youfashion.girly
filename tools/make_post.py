@@ -179,3 +179,41 @@ if __name__ == "__main__":
     (ROOT / "posts").mkdir(exist_ok=True)
     for (W, H, tag) in [(1080, 1350, "ig"), (1080, 1920, "tiktok")]:
         print(build(p, a.image, head, pal, W, H, ROOT / f"posts/{a.no:02d}_{tag}.jpg", [float(v) for v in a.crop.split(",")] if a.crop else None))
+
+
+def build_classic(p, img_path, headline, palette, W, H, out, crop=None):
+    """Layout matching the reference post: big centered #N, product, bold name line, handle bottom-right."""
+    c1, c2, ink = PALETTES[palette]
+    canvas = gradient((W, H), c1, c2).convert("RGBA")
+    # two soft blobs behind the product, like the reference
+    blobs = Image.new("RGBA", (W, H), (255, 255, 255, 0))
+    bd = ImageDraw.Draw(blobs)
+    cy = int(H * 0.47)
+    bd.ellipse([W * 0.50, cy - H * 0.13, W * 0.86, cy + H * 0.07], fill=ink + (40,))
+    bd.ellipse([W * 0.16, cy - H * 0.02, W * 0.40, cy + H * 0.14], fill=ink + (28,))
+    canvas = Image.alpha_composite(canvas, blobs.filter(ImageFilter.GaussianBlur(4)))
+    prod = cutout(img_path, crop=crop)
+    prod.thumbnail((int(W * 0.62), int(H * 0.36)))
+    px, py = (W - prod.width) // 2, cy - prod.height // 2
+    canvas.alpha_composite(prod, (px, py))
+    d = ImageDraw.Draw(canvas)
+    f_num = font("segoeuib.ttf", 120)
+    num = f"#{p['no']}"
+    d.text(((W - d.textlength(num, font=f_num)) / 2, int(H * 0.11)), num, font=f_num, fill=ink)
+    f_head = font("segoeuib.ttf", 62)
+    y = int(H * 0.69)
+    for ln in wrap(d, headline, f_head, W - 160)[:3]:
+        d.text(((W - d.textlength(ln, font=f_head)) / 2, y), ln, font=f_head, fill=ink); y += 74
+    y += 18
+    stars(d, (W - (5 * 46)) / 2 - 60, y, p["rating"], 40, ink)
+    f_small = font("segoeuib.ttf", 30)
+    d.text(((W - (5 * 46)) / 2 + 190, y + 2), f"{p['rating']}", font=f_small, fill=ink)
+    y += 62
+    f_body = font("segoeui.ttf", 34)
+    for ln in wrap(d, p["blurb"], f_body, W - 200)[:2]:
+        d.text(((W - d.textlength(ln, font=f_body)) / 2, y), ln, font=f_body, fill=(70, 58, 76)); y += 46
+    f_wm = font("segoeui.ttf", 32)
+    wm = "@yourfashion.girly"
+    d.text((W - 60 - d.textlength(wm, font=f_wm), H - 80), wm, font=f_wm, fill=ink)
+    canvas.convert("RGB").save(out, quality=95)
+    return out
