@@ -1,4 +1,4 @@
-# yourfashion.girly affiliate
+# youfashion.girly affiliate
 
 - `site/` static product finder (deploy this folder on Vercel; no build step). Edit `site/products.json` to add products; set `thumbnail` to your own posted photo URL.
 - `tools/make_post.py` reusable post template (IG 4:5 + TikTok 9:16). Example:

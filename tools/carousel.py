@@ -66,7 +66,7 @@ def cover(c, W, H, out):
     d = ImageDraw.Draw(cv)
     yy = centered(d, base + int(H * (0.04 if tall else 0.05)), "Geser untuk lihat semuanya  →", m.font("segoeuib.ttf", 36), ink, W, W)
     f_wm = m.font("segoeui.ttf", 32)
-    wm = "@yourfashion.girly"
+    wm = "@youfashion.girly"
     if tall:
         d.text((910 - d.textlength(wm, font=f_wm), max(yy + 30, int(H * 0.78))), wm, font=f_wm, fill=ink)
     else:
@@ -81,7 +81,7 @@ def cta(c, W, H, out):
     tall = H > 1500
     y = int(H * (0.25 if tall else 0.30))
     y = centered(d, y, "Follow for more catalog", m.font("segoeuib.ttf", 86), ink, W, 760 if tall else W - 140)
-    y = centered(d, y + 30, "@yourfashion.girly", m.font("segoeui.ttf", 46), ink, W, W)
+    y = centered(d, y + 30, "@youfashion.girly", m.font("segoeui.ttf", 46), ink, W, W)
     # request box
     box_top = y + int(H * 0.07)
     lines = ["Mau produk apa lagi?", "Request di komen ya!", "Semua link: cari nomornya di link bio"]

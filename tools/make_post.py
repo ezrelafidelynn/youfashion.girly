@@ -1,4 +1,4 @@
-"""Reusable post template for @yourfashion.girly.
+"""Reusable post template for @youfashion.girly.
 
 Usage:
   python tools/make_post.py <product_no> <raw_image_path> [--headline "..."] [--palette lavender|blush|sage|sky]
@@ -157,7 +157,7 @@ def build(p, img_path, headline, palette, W, H, out, crop=None):
 
     # watermark
     f_wm = font("georgiai.ttf", 36)
-    wm = "@yourfashion.girly"
+    wm = "@youfashion.girly"
     d.text(((W - d.textlength(wm, font=f_wm)) / 2, card_top + 380 if H > 1500 else H - int(H * 0.065)), wm, font=f_wm, fill=ink + (220,))
     canvas.convert("RGB").save(out, quality=95)
     return out
@@ -231,7 +231,7 @@ def build_classic(p, img_path, headline, palette, W, H, out, crop=None, nocut=Fa
     for ln in wrap(d, p.get("comment", p["blurb"]), f_body, text_w)[:4]:
         d.text(((W - d.textlength(ln, font=f_body)) / 2, y), ln, font=f_body, fill=(70, 58, 76)); y += 46
     f_wm = font("segoeui.ttf", 32)
-    wm = "@yourfashion.girly"
+    wm = "@youfashion.girly"
     if tall:
         d.text((910 - d.textlength(wm, font=f_wm), max(y + 24, int(H * 0.78))), wm, font=f_wm, fill=ink)
     else:
