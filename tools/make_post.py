@@ -194,28 +194,31 @@ def photo_card(path, crop=None, radius=36):
 
 
 def build_classic(p, img_path, headline, palette, W, H, out, crop=None, nocut=False):
-    """Layout matching the reference post: big centered #N, product, bold name line, handle bottom-right."""
+    """Big centered #N, product, name, stars + review count, commentary, handle bottom-right.
+
+    TikTok (tall) slides keep everything inside the app's safe zone: below the
+    "Find related content" bar (~top 17%), above the caption/username (~bottom 19%)
+    and left of the like/comment button strip on the right (x > ~920 from y ~1040).
+    """
     c1, c2, ink = PALETTES[palette]
     canvas = gradient((W, H), c1, c2).convert("RGBA")
-    # two soft blobs behind the product, like the reference
-    blobs = Image.new("RGBA", (W, H), (255, 255, 255, 0))
-    bd = ImageDraw.Draw(blobs)
     tall = H > 1500
-    cy = int(H * (0.42 if tall else 0.36))
-    bd.ellipse([W * 0.50, cy - H * 0.13, W * 0.86, cy + H * 0.07], fill=ink + (40,))
-    bd.ellipse([W * 0.16, cy - H * 0.02, W * 0.40, cy + H * 0.14], fill=ink + (28,))
-    pass  # no blobs
     prod = photo_card(img_path, crop) if nocut else cutout(img_path, crop=crop)
-    prod.thumbnail((int(W * 0.62), int(H * (0.34 if tall else 0.33))) if not nocut else (int(W * 0.56), int(H * (0.32 if tall else 0.31))))
+    if tall:
+        cy, num_y, max_w, text_w = int(H * 0.40), int(H * 0.175), 760, 760
+        prod.thumbnail((int(W * 0.60), int(H * 0.29)) if not nocut else (int(W * 0.54), int(H * 0.28)))
+    else:
+        cy, num_y, max_w, text_w = int(H * 0.36), int(H * 0.05), W - 160, W - 220
+        prod.thumbnail((int(W * 0.62), int(H * 0.33)) if not nocut else (int(W * 0.56), int(H * 0.31)))
     px, py = (W - prod.width) // 2, cy - prod.height // 2
     canvas.alpha_composite(prod, (px, py))
     d = ImageDraw.Draw(canvas)
     f_num = font("segoeuib.ttf", 120)
     num = f"#{p['no']}"
-    d.text(((W - d.textlength(num, font=f_num)) / 2, int(H * (0.09 if tall else 0.05))), num, font=f_num, fill=ink)
+    d.text(((W - d.textlength(num, font=f_num)) / 2, num_y), num, font=f_num, fill=ink)
     f_head = font("segoeuib.ttf", 58)
-    y = cy + int(H * (0.19 if tall else 0.185))
-    for ln in wrap(d, p.get("title", headline), f_head, W - 160)[:2]:
+    y = py + prod.height + int(H * (0.025 if tall else 0.03)) if tall else cy + int(H * 0.185)
+    for ln in wrap(d, p.get("title", headline), f_head, max_w)[:2]:
         d.text(((W - d.textlength(ln, font=f_head)) / 2, y), ln, font=f_head, fill=ink); y += 68
     y += 10
     f_small = font("segoeuib.ttf", 30)
@@ -225,10 +228,13 @@ def build_classic(p, img_path, headline, palette, W, H, out, crop=None, nocut=Fa
     d.text((sx + 5 * 46 + 16, y + 2), rt, font=f_small, fill=ink)
     y += 64
     f_body = font("segoeui.ttf", 33)
-    for ln in wrap(d, p.get("comment", p["blurb"]), f_body, W - 220)[:4]:
+    for ln in wrap(d, p.get("comment", p["blurb"]), f_body, text_w)[:4]:
         d.text(((W - d.textlength(ln, font=f_body)) / 2, y), ln, font=f_body, fill=(70, 58, 76)); y += 46
     f_wm = font("segoeui.ttf", 32)
     wm = "@yourfashion.girly"
-    d.text((W - 60 - d.textlength(wm, font=f_wm), H - 80), wm, font=f_wm, fill=ink)
+    if tall:
+        d.text((910 - d.textlength(wm, font=f_wm), max(y + 24, int(H * 0.78))), wm, font=f_wm, fill=ink)
+    else:
+        d.text((W - 60 - d.textlength(wm, font=f_wm), H - 80), wm, font=f_wm, fill=ink)
     canvas.convert("RGB").save(out, quality=95)
     return out

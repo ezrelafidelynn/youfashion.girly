@@ -46,24 +46,31 @@ def cover(c, W, H, out):
     c1, c2, ink = m.PALETTES[c["palette"]]
     cv = m.gradient((W, H), c1, c2).convert("RGBA")
     d = ImageDraw.Draw(cv)
-    y = int(H * (0.14 if H > 1500 else 0.09))
+    tall = H > 1500
+    y = int(H * (0.185 if tall else 0.09))
+    tw = 780 if tall else W - 140
     y = centered(d, y, c["kicker"], m.font("segoeuib.ttf", 34), ink, W, W)
-    y = centered(d, y + 24, c["title"], m.font("segoeuib.ttf", 84), ink, W, W - 140)
-    y = centered(d, y + 18, c["sub"], m.font("segoeui.ttf", 38), (90, 78, 96), W, W - 160)
-    # product row
-    row_h = int(H * 0.26)
+    y = centered(d, y + 24, c["title"], m.font("segoeuib.ttf", 84), ink, W, tw)
+    y = centered(d, y + 18, c["sub"], m.font("segoeui.ttf", 38), (90, 78, 96), W, tw - 20)
+    # product row (TikTok: kept left of the right-side button strip)
+    row_h = int(H * (0.22 if tall else 0.26))
+    row_w = 760 if tall else W - 120
     ims = [product_img(n, row_h) for n in c["products"][:4]]
     gap = 24
-    scale = min(1, (W - 120 - gap * (len(ims) - 1)) / sum(i.width for i in ims))
+    scale = min(1, (row_w - gap * (len(ims) - 1)) / sum(i.width for i in ims))
     ims = [i.resize((max(1, int(i.width * scale)), max(1, int(i.height * scale)))) for i in ims]
     x = (W - sum(i.width for i in ims) - gap * (len(ims) - 1)) // 2
-    base = y + int(H * 0.06) + row_h
+    base = y + (int(H * 0.04) + max(i.height for i in ims) if tall else int(H * 0.06) + row_h)
     for i in ims:
         cv.alpha_composite(i, (x, base - i.height)); x += i.width + gap
     d = ImageDraw.Draw(cv)
-    centered(d, base + int(H * 0.05), "Geser untuk lihat semuanya  →", m.font("segoeuib.ttf", 36), ink, W, W)
+    yy = centered(d, base + int(H * (0.04 if tall else 0.05)), "Geser untuk lihat semuanya  →", m.font("segoeuib.ttf", 36), ink, W, W)
     f_wm = m.font("segoeui.ttf", 32)
-    d.text((W - 60 - d.textlength("@yourfashion.girly", font=f_wm), H - 80), "@yourfashion.girly", font=f_wm, fill=ink)
+    wm = "@yourfashion.girly"
+    if tall:
+        d.text((910 - d.textlength(wm, font=f_wm), max(yy + 30, int(H * 0.78))), wm, font=f_wm, fill=ink)
+    else:
+        d.text((W - 60 - d.textlength(wm, font=f_wm), H - 80), wm, font=f_wm, fill=ink)
     cv.convert("RGB").save(out, quality=95)
 
 
@@ -71,20 +78,23 @@ def cta(c, W, H, out):
     c1, c2, ink = m.PALETTES[c["palette"]]
     cv = m.gradient((W, H), c1, c2).convert("RGBA")
     d = ImageDraw.Draw(cv)
-    y = int(H * 0.30)
-    y = centered(d, y, "Follow for more catalog", m.font("segoeuib.ttf", 86), ink, W, W - 140)
+    tall = H > 1500
+    y = int(H * (0.25 if tall else 0.30))
+    y = centered(d, y, "Follow for more catalog", m.font("segoeuib.ttf", 86), ink, W, 760 if tall else W - 140)
     y = centered(d, y + 30, "@yourfashion.girly", m.font("segoeui.ttf", 46), ink, W, W)
     # request box
     box_top = y + int(H * 0.07)
     lines = ["Mau produk apa lagi?", "Request di komen ya!", "Semua link: cari nomornya di link bio"]
     card = Image.new("RGBA", (W, H), (255, 255, 255, 0))
-    ImageDraw.Draw(card).rounded_rectangle([110, box_top, W - 110, box_top + 300], 40, fill=(255, 255, 255, 200))
+    bx = 160 if tall else 110
+    ImageDraw.Draw(card).rounded_rectangle([bx, box_top, W - bx, box_top + 300], 40, fill=(255, 255, 255, 200))
     cv = Image.alpha_composite(cv, card)
     d = ImageDraw.Draw(cv)
     yy = box_top + 50
-    yy = centered(d, yy, lines[0], m.font("segoeuib.ttf", 48), ink, W, W - 260)
-    yy = centered(d, yy + 6, lines[1], m.font("segoeuib.ttf", 48), ink, W, W - 260)
-    centered(d, yy + 26, lines[2], m.font("segoeui.ttf", 32), (90, 78, 96), W, W - 260)
+    iw = 640 if tall else W - 260
+    yy = centered(d, yy, lines[0], m.font("segoeuib.ttf", 48), ink, W, iw)
+    yy = centered(d, yy + 6, lines[1], m.font("segoeuib.ttf", 48), ink, W, iw)
+    centered(d, yy + 26, lines[2], m.font("segoeui.ttf", 32), (90, 78, 96), W, iw)
     cv.convert("RGB").save(out, quality=95)
 
 
