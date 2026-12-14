@@ -29,6 +29,11 @@ JOBS = {
     21: ("21_0", "Hanasui Liplast Cream", None, True),
     22: ("22_0", "Timephoria Eternal Lip Matte", [0.25, 0.02, 0.75, 0.78], True),
     23: ("23_0", "Maybelline Superstay Matte Ink", None, True),
+    24: ("24_0", "TIRTIR Mask Fit Red Cushion", [0.2, 0.40, 0.92, 0.97], True),
+    25: ("25_0", "LANEIGE Lip Sleeping Mask", [0.1, 0.37, 0.40, 0.80], True),
+    26: ("26_1", "rom&nd Juicy Lasting Tint", [0, 0.3, 1, 0.95], True),
+    27: ("27_0", "Hanasui Next Level Butter Balm", [0.04, 0.05, 0.46, 0.97], True),
+    28: ("28_0", "Elfisha Skin Paket Lengkap", [0.17, 0.5, 0.82, 0.93], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

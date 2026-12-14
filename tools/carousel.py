@@ -27,6 +27,9 @@ CAROUSELS = [
     {"slug": "viral-lip-cream", "palette": "mauve", "kicker": "VIRAL DI SHOPEE",
      "title": "Lip cream paling viral minggu ini", "sub": "Wardah · Hanasui · Timephoria · Maybelline",
      "products": [20, 21, 22, 23]},
+    {"slug": "glow-up-korea", "palette": "sage", "kicker": "MAKEUP & CARE",
+     "title": "Glow-up essentials ala Korea", "sub": "TIRTIR · rom&nd · LANEIGE · Hanasui · Elfisha",
+     "products": [24, 26, 25, 27, 28]},
 ]
 
 
