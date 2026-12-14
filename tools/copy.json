@@ -1,21 +1,94 @@
 {
-"1":  ["Dr.Althea 345 Relief Cream", "Menenangkan kemerahan dan bekas jerawat, teksturnya ringan dan cepat meresap. Cocok buat kulit berjerawat, sensitif, kombinasi sampai kering."],
-"2":  ["Vaseline Gluta-Hya Body Serum", "Bikin kulit badan lebih cerah dan lembap tanpa lengket. Isi 3 x 330ml, pas buat kulit badan yang kusam, kering atau belang."],
-"3":  ["Pond's Bright Miracle Facial Foam", "Busanya lembut tapi membersihkan maksimal, bantu meratakan warna kulit. Cocok buat kulit kusam, normal sampai berminyak."],
-"4":  ["barenbliss Bloomvegan 2-in-1 Cushion", "Cushion dan bedak dalam satu, semi-matte, tahan lama dan ada SPF 35. Pas buat kulit normal sampai berminyak yang aktif seharian."],
-"5":  ["Dyson Airwrap Coanda2x", "Bisa curly, blow-out dan lurus dalam satu alat tanpa panas berlebih. Aman buat semua jenis rambut, apalagi rambut yang gampang rusak."],
-"6":  ["Medicube AGE-R Booster Pro", "Device skincare Korea dengan 6 mode, bantu serum meresap dan kulit tampak kencang dan glowing. Buat semua jenis kulit yang mau perawatan ala klinik di rumah."],
-"7":  ["SOME BY MI Yuja Niacin Set", "4 step lengkap dari cleanser sampai cream untuk mencerahkan kulit kusam dan noda hitam. Cocok buat kulit normal sampai kombinasi."],
-"8":  ["LANEIGE Water Bank Blue Hyaluronic Serum", "Hidrasi dalam yang memperkuat skin barrier, makeup jadi lebih nempel. Paling pas buat kulit kering dan dehidrasi."],
-"9":  ["Kin + Ally GripPRO Yoga Mat 5mm", "Tetap anti slip walau berkeringat, empuk 5mm buat yoga dan pilates. Cocok dari pemula sampai yang rutin olahraga."],
-"10": ["En-Ji Miryun Slingbag", "Quilted elegan dengan strap rantai, bisa dipakai di bahu atau diselempang. Pas buat kuliah, kerja sampai hangout."],
-"11": ["KOUYOO Coquette Ribbon Cardigan", "Rajutan lembut dengan detail pita yang manis dan nggak gatal. Outer andalan buat gaya coquette dan ruangan ber-AC."],
-"12": ["ZYTADELIA Margaret Ballet Flats", "Mesh dengan detail mutiara, empuk dipakai jalan seharian. Cocok buat gaya balletcore ke kampus atau kantor."],
-"13": ["Soft Girl Ruffle Long Dress", "Ruffle berlapis dengan lengan panjang, jatuhnya cantik buat acara atau kondangan. Aman juga dipadu hijab."],
-"14": ["Elavoz Lara Long Crop Tee", "Atasan basic berbahan stretch yang nyaman dan gampang di-mix & match. Paling cakep dipadu celana atau rok high-waist."],
-"15": ["Dr.Althea Vitamin C Boosting Serum", "Vitamin C yang lembut dan nggak perih, mencerahkan kulit kusam dan noda hitam. Aman buat kulit sensitif juga."],
-"16": ["Dr.Althea Aqua Glowing Sunscreen", "SPF 50+ PA++++ yang dewy tanpa white cast, kulit jadi glowing. Cocok buat kulit normal sampai kering dan enak sebelum makeup."],
-"17": ["Dr.Althea 147 Barrier Cream", "Krim pemulih yang memperkuat skin barrier dan melembapkan semalaman. Buat kulit kering, sensitif atau yang barrier-nya lagi rusak."],
-"18": ["Dr.Althea 345 Relief Cream Mist", "Mist 2 lapis cream dan essence buat melembapkan dan menenangkan kulit di siang hari. Cocok buat semua jenis kulit, termasuk berjerawat."],
-"19": ["Dyson Supersonic r Hair Dryer", "Lebih ringan dan kecil tapi tetap cepat, rambut kering tanpa panas ekstrem. Cocok buat semua jenis rambut, terutama yang kering dan frizzy."]
+"1": [
+"Dr.Althea 345 Relief Cream",
+"Menenangkan kemerahan dan bekas jerawat, teksturnya ringan dan cepat meresap. Cocok buat kulit berjerawat, sensitif, kombinasi sampai kering."
+],
+"2": [
+"Vaseline Gluta-Hya Body Serum",
+"Bikin kulit badan lebih cerah dan lembap tanpa lengket. Isi 3 x 330ml, pas buat kulit badan yang kusam, kering atau belang."
+],
+"3": [
+"Pond's Bright Miracle Facial Foam",
+"Busanya lembut tapi membersihkan maksimal, bantu meratakan warna kulit. Cocok buat kulit kusam, normal sampai berminyak."
+],
+"4": [
+"barenbliss Bloomvegan 2-in-1 Cushion",
+"Cushion dan bedak dalam satu, semi-matte, tahan lama dan ada SPF 35. Pas buat kulit normal sampai berminyak yang aktif seharian."
+],
+"5": [
+"Dyson Airwrap Coanda2x",
+"Bisa curly, blow-out dan lurus dalam satu alat tanpa panas berlebih. Aman buat semua jenis rambut, apalagi rambut yang gampang rusak."
+],
+"6": [
+"Medicube AGE-R Booster Pro",
+"Device skincare Korea dengan 6 mode, bantu serum meresap dan kulit tampak kencang dan glowing. Buat semua jenis kulit yang mau perawatan ala klinik di rumah."
+],
+"7": [
+"SOME BY MI Yuja Niacin Set",
+"4 step lengkap dari cleanser sampai cream untuk mencerahkan kulit kusam dan noda hitam. Cocok buat kulit normal sampai kombinasi."
+],
+"8": [
+"LANEIGE Water Bank Blue Hyaluronic Serum",
+"Hidrasi dalam yang memperkuat skin barrier, makeup jadi lebih nempel. Paling pas buat kulit kering dan dehidrasi."
+],
+"9": [
+"Kin + Ally GripPRO Yoga Mat 5mm",
+"Tetap anti slip walau berkeringat, empuk 5mm buat yoga dan pilates. Cocok dari pemula sampai yang rutin olahraga."
+],
+"10": [
+"En-Ji Miryun Slingbag",
+"Quilted elegan dengan strap rantai, bisa dipakai di bahu atau diselempang. Pas buat kuliah, kerja sampai hangout."
+],
+"11": [
+"KOUYOO Coquette Ribbon Cardigan",
+"Rajutan lembut dengan detail pita yang manis dan nggak gatal. Outer andalan buat gaya coquette dan ruangan ber-AC."
+],
+"12": [
+"ZYTADELIA Margaret Ballet Flats",
+"Mesh dengan detail mutiara, empuk dipakai jalan seharian. Cocok buat gaya balletcore ke kampus atau kantor."
+],
+"13": [
+"Soft Girl Ruffle Long Dress",
+"Ruffle berlapis dengan lengan panjang, jatuhnya cantik buat acara atau kondangan. Aman juga dipadu hijab."
+],
+"14": [
+"Elavoz Lara Long Crop Tee",
+"Atasan basic berbahan stretch yang nyaman dan gampang di-mix & match. Paling cakep dipadu celana atau rok high-waist."
+],
+"15": [
+"Dr.Althea Vitamin C Boosting Serum",
+"Vitamin C yang lembut dan nggak perih, mencerahkan kulit kusam dan noda hitam. Aman buat kulit sensitif juga."
+],
+"16": [
+"Dr.Althea Aqua Glowing Sunscreen",
+"SPF 50+ PA++++ yang dewy tanpa white cast, kulit jadi glowing. Cocok buat kulit normal sampai kering dan enak sebelum makeup."
+],
+"17": [
+"Dr.Althea 147 Barrier Cream",
+"Krim pemulih yang memperkuat skin barrier dan melembapkan semalaman. Buat kulit kering, sensitif atau yang barrier-nya lagi rusak."
+],
+"18": [
+"Dr.Althea 345 Relief Cream Mist",
+"Mist 2 lapis cream dan essence buat melembapkan dan menenangkan kulit di siang hari. Cocok buat semua jenis kulit, termasuk berjerawat."
+],
+"19": [
+"Dyson Supersonic r Hair Dryer",
+"Lebih ringan dan kecil tapi tetap cepat, rambut kering tanpa panas ekstrem. Cocok buat semua jenis rambut, terutama yang kering dan frizzy."
+],
+"20": [
+"Wardah Matte Lip Cream",
+"Warnanya intens tapi teksturnya creamy, tidak bikin bibir kering. Cocok buat sehari-hari, kuliah dan kerja."
+],
+"21": [
+"Hanasui Next Level Liplast Cream",
+"Tahan sampai 16 jam, ringan dan tidak lengket. Cocok buat yang sering makan minum tapi mau warna bibir tetap rapi, harganya ramah."
+],
+"22": [
+"Timephoria Eternal Lip Matte",
+"Liptint transferproof dengan kemasan metalik yang estetik. Pas buat kamu yang mau warna bold dan tahan lama buat acara atau foto."
+],
+"23": [
+"Maybelline Superstay Matte Ink",
+"Pemenang Shopee Beauty Awards kategori lip makeup, matte pekat dan tahan 16 jam. Cocok buat yang butuh warna bibir kuat seharian tanpa touch up."
+]
 }

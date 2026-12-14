@@ -24,6 +24,9 @@ CAROUSELS = [
     {"slug": "soft-girl-outfit", "palette": "sky", "kicker": "OUTFIT CATALOG",
      "title": "Soft girl outfit essentials", "sub": "Tas, cardigan, flats, dress & crop tee",
      "products": [10, 11, 12, 13, 14]},
+    {"slug": "viral-lip-cream", "palette": "mauve", "kicker": "VIRAL DI SHOPEE",
+     "title": "Lip cream paling viral minggu ini", "sub": "Wardah · Hanasui · Timephoria · Maybelline",
+     "products": [20, 21, 22, 23]},
 ]
 
 

@@ -17,9 +17,10 @@ PALETTES = {  # soft, simple, never yellow
     "lavender": ((236, 228, 247), (247, 236, 243), (92, 70, 120)),
     "blush":    ((250, 232, 238), (244, 238, 248), (140, 72, 104)),
     "sage":     ((228, 239, 232), (243, 240, 246), (64, 96, 80)),
+    "mauve":    ((244, 230, 238), (238, 234, 248), (124, 62, 98)),
     "sky":      ((226, 236, 248), (246, 238, 246), (64, 84, 128)),
 }
-CAT_PALETTE = {"kpop-skincare": "blush", "wonyoungism": "lavender", "fashion": "sky"}
+CAT_PALETTE = {"kpop-skincare": "blush", "wonyoungism": "lavender", "fashion": "sky", "lip-makeup": "mauve"}
 
 
 def font(name, size):

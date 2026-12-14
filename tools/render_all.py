@@ -25,6 +25,10 @@ JOBS = {
     17: ("17_0", "Dr.Althea 147 Barrier Cream is THAT GIRL", None, True),
     18: ("18_0", "Dr.Althea 345 Relief Mist is THAT GIRL", None, True),
     19: ("19_0", "Dyson Supersonic is THAT GIRL", [0.36, 0.08, 1, 1], False),
+    20: ("20_0", "Wardah Matte Lip Cream", None, True),
+    21: ("21_0", "Hanasui Liplast Cream", None, True),
+    22: ("22_0", "Timephoria Eternal Lip Matte", [0.25, 0.02, 0.75, 0.78], True),
+    23: ("23_0", "Maybelline Superstay Matte Ink", None, True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 
