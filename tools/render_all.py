@@ -34,6 +34,10 @@ JOBS = {
     26: ("26_1", "rom&nd Juicy Lasting Tint", [0, 0.3, 1, 0.95], True),
     27: ("27_0", "Hanasui Next Level Butter Balm", [0.04, 0.05, 0.46, 0.97], True),
     28: ("28_0", "Elfisha Skin Paket Lengkap", [0.17, 0.5, 0.82, 0.93], True),
+    29: ("29_1", "Billiondollarlab Super Smooth Hair Serum", [0.34, 0.25, 0.66, 0.72], True),
+    30: ("30_0", "Daeng Gi Meo Ri Shampoo for Damaged Hair", [0.1, 0.15, 0.36, 0.97], False),
+    31: ("31_1", "Billiondollarlab Hair Glaze Hair Mask", [0.3, 0.28, 0.7, 0.68], True),
+    32: ("32_0", "Xiaomi Ionic Hair Dryer H300", [0.15, 0.05, 0.9, 0.95], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

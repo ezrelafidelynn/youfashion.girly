@@ -30,6 +30,9 @@ CAROUSELS = [
     {"slug": "glow-up-korea", "palette": "sage", "kicker": "MAKEUP & CARE",
      "title": "Glow-up essentials ala Korea", "sub": "TIRTIR · rom&nd · LANEIGE · Hanasui · Elfisha",
      "products": [24, 26, 25, 27, 28]},
+    {"slug": "viral-hair-care", "palette": "coral", "kicker": "VIRAL DI SHOPEE",
+     "title": "Hair care viral buat rambut lembut", "sub": "Billiondollarlab · Daeng Gi Meo Ri · Xiaomi",
+     "products": [29, 30, 31, 32]},
 ]
 
 
