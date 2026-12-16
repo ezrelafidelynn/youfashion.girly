@@ -42,6 +42,10 @@ JOBS = {
     34: ("34_0", "FLOWERGLASS Hair & Body Mist La Vie En Rose", [0.07, 0.16, 0.255, 0.97], True),
     35: ("35_0", "HMNS Philea Eau De Parfum", [0.27, 0.12, 0.6, 0.9], True),
     36: ("36_0", "Pinkberry Hair & Body Mist Evening Tea", [0.09, 0.2, 0.345, 0.97], True),
+    37: ("37_0", "Amura Double Action Body Serum", [0.07, 0.17, 0.37, 0.86], True),
+    38: ("38_0", "NR Beauty AHA Body Lotion", [0.28, 0.2, 0.75, 0.86], True),
+    39: ("39_0", "Wardah Soft Body Scrub", [0.03, 0.5, 0.9, 0.9], True),
+    40: ("40_0", "Hanasui Brightening Body Scrub", [0.07, 0.18, 0.45, 0.78], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

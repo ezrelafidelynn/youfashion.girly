@@ -36,6 +36,9 @@ CAROUSELS = [
     {"slug": "viral-parfum", "palette": "lavender", "kicker": "VIRAL DI SHOPEE",
      "title": "Parfum & body mist paling dicari", "sub": "HMNS · Botanical Essentials · FLOWERGLASS · Pinkberry",
      "products": [35, 33, 34, 36]},
+    {"slug": "viral-body-care", "palette": "aqua", "kicker": "VIRAL DI SHOPEE",
+     "title": "Body care viral buat kulit halus", "sub": "Amura · NR Beauty · Wardah · Hanasui",
+     "products": [37, 38, 39, 40]},
 ]
 
 
