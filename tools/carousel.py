@@ -33,6 +33,9 @@ CAROUSELS = [
     {"slug": "viral-hair-care", "palette": "coral", "kicker": "VIRAL DI SHOPEE",
      "title": "Hair care viral buat rambut lembut", "sub": "Billiondollarlab · Daeng Gi Meo Ri · Xiaomi",
      "products": [29, 30, 31, 32]},
+    {"slug": "viral-parfum", "palette": "lavender", "kicker": "VIRAL DI SHOPEE",
+     "title": "Parfum & body mist paling dicari", "sub": "HMNS · Botanical Essentials · FLOWERGLASS · Pinkberry",
+     "products": [35, 33, 34, 36]},
 ]
 
 

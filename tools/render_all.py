@@ -38,6 +38,10 @@ JOBS = {
     30: ("30_0", "Daeng Gi Meo Ri Shampoo for Damaged Hair", [0.1, 0.15, 0.36, 0.97], False),
     31: ("31_1", "Billiondollarlab Hair Glaze Hair Mask", [0.3, 0.28, 0.7, 0.68], True),
     32: ("32_0", "Xiaomi Ionic Hair Dryer H300", [0.15, 0.05, 0.9, 0.95], True),
+    33: ("33_0", "Botanical Essentials Hair & Body Moodshake Mist", [0.03, 0.35, 0.64, 0.97], True),
+    34: ("34_0", "FLOWERGLASS Hair & Body Mist La Vie En Rose", [0.07, 0.16, 0.255, 0.97], True),
+    35: ("35_0", "HMNS Philea Eau De Parfum", [0.27, 0.12, 0.6, 0.9], True),
+    36: ("36_0", "Pinkberry Hair & Body Mist Evening Tea", [0.09, 0.2, 0.345, 0.97], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

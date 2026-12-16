@@ -15,6 +15,7 @@ SCENES = {  # wall top, wall bottom, podium top, podium side, ink
     "glow-up":       ((208, 224, 214), (228, 240, 232), (242, 248, 244), (186, 206, 194), (52, 84, 68)),
     "lip-makeup":    ((232, 208, 222), (244, 230, 240), (250, 242, 247), (214, 190, 206), (124, 62, 98)),
     "hair-care":     ((238, 208, 212), (250, 232, 234), (253, 244, 245), (222, 190, 196), (130, 62, 72)),
+    "fragrance":     ((212, 206, 226), (234, 228, 240), (244, 240, 248), (200, 192, 214), (84, 66, 112)),
     "fashion":       ((204, 220, 234), (232, 240, 247), (244, 248, 252), (190, 204, 220), (60, 80, 110)),
 }
 
@@ -56,7 +57,7 @@ def build(p, out):
     # title block (top)
     y = 120
     f_k = m.font("segoeuib.ttf", 30)
-    kick = {"kpop-skincare": "K-BEAUTY PICK", "wonyoungism": "WONYOUNGISM", "fashion": "SOFT GIRL OUTFIT", "lip-makeup": "VIRAL LIP PICK", "glow-up": "GLOW-UP PICK", "hair-care": "HAIR CARE PICK"}[p["category"]]
+    kick = {"kpop-skincare": "K-BEAUTY PICK", "wonyoungism": "WONYOUNGISM", "fashion": "SOFT GIRL OUTFIT", "lip-makeup": "VIRAL LIP PICK", "glow-up": "GLOW-UP PICK", "hair-care": "HAIR CARE PICK", "fragrance": "PARFUM VIRAL"}[p["category"]]
     d.text(((W - d.textlength(kick, font=f_k)) / 2, y), kick, font=f_k, fill=ink)
     y += 60
     f_t = m.font("segoeuib.ttf", 70)
