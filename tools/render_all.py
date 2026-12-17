@@ -46,6 +46,10 @@ JOBS = {
     38: ("38_0", "NR Beauty AHA Body Lotion", [0.28, 0.2, 0.75, 0.86], True),
     39: ("39_0", "Wardah Soft Body Scrub", [0.03, 0.5, 0.9, 0.9], True),
     40: ("40_0", "Hanasui Brightening Body Scrub", [0.07, 0.18, 0.45, 0.78], True),
+    41: ("41_0", "Facetology Triple Care Sunscreen SPF 40", [0.52, 0.22, 0.88, 0.97], True),
+    42: ("42_0", "The Originote Ceramella Sunscreen SPF 50", [0.18, 0.14, 0.45, 0.78], True),
+    43: ("43_0", "OMG Oh My Glow UV Sunscreen SPF 50", [0.4, 0.25, 0.66, 0.9], True),
+    44: ("44_0", "EMINA Sun Battle Bright Glow SPF 35", [0.03, 0.17, 0.40, 0.97], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

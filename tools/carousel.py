@@ -39,6 +39,9 @@ CAROUSELS = [
     {"slug": "viral-body-care", "palette": "aqua", "kicker": "VIRAL DI SHOPEE",
      "title": "Body care viral buat kulit halus", "sub": "Amura · NR Beauty · Wardah · Hanasui",
      "products": [37, 38, 39, 40]},
+    {"slug": "viral-sunscreen", "palette": "periwinkle", "kicker": "VIRAL DI SHOPEE",
+     "title": "Sunscreen viral yang ringan & nggak lengket", "sub": "Facetology · The Originote · OMG · EMINA",
+     "products": [42, 41, 43, 44]},
 ]
 
 
