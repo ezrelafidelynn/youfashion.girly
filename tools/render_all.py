@@ -50,6 +50,10 @@ JOBS = {
     42: ("42_0", "The Originote Ceramella Sunscreen SPF 50", [0.18, 0.14, 0.45, 0.78], True),
     43: ("43_0", "OMG Oh My Glow UV Sunscreen SPF 50", [0.4, 0.25, 0.66, 0.9], True),
     44: ("44_0", "EMINA Sun Battle Bright Glow SPF 35", [0.03, 0.17, 0.40, 0.97], True),
+    45: ("45_0", "BNB barenbliss Roll To Volume & High Mascara", [0.22, 0.3, 0.56, 0.86], True),
+    46: ("46_1", "PINKFLASH Liquid Eyeliner Waterproof Black E01", [0.0, 0.1, 0.38, 1.0], True),
+    47: ("47_1", "FOCALLURE Waterproof Long-Lasting Eyebrow Pencil", [0.0, 0.0, 0.42, 1.0], True),
+    48: ("48_0", "DAZZLE ME Lock & Wing! Duo Eyeliner", [0.05, 0.1, 0.45, 0.95], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

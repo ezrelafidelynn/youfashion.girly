@@ -42,6 +42,9 @@ CAROUSELS = [
     {"slug": "viral-sunscreen", "palette": "periwinkle", "kicker": "VIRAL DI SHOPEE",
      "title": "Sunscreen viral yang ringan & nggak lengket", "sub": "Facetology · The Originote · OMG · EMINA",
      "products": [42, 41, 43, 44]},
+    {"slug": "viral-eye-makeup", "palette": "rose", "kicker": "VIRAL DI SHOPEE",
+     "title": "Eye makeup viral buat tatapan mata cantik", "sub": "barenbliss · PINKFLASH · FOCALLURE · DAZZLE ME",
+     "products": [45, 46, 48, 47]},
 ]
 
 

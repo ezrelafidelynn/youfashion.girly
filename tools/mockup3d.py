@@ -18,6 +18,7 @@ SCENES = {  # wall top, wall bottom, podium top, podium side, ink
     "fragrance":     ((212, 206, 226), (234, 228, 240), (244, 240, 248), (200, 192, 214), (84, 66, 112)),
     "body-care":     ((200, 228, 228), (226, 242, 242), (240, 249, 249), (180, 206, 208), (44, 88, 92)),
     "sunscreen":     ((214, 214, 238), (236, 232, 248), (246, 244, 252), (194, 192, 220), (70, 68, 120)),
+    "eye-makeup":    ((240, 208, 222), (250, 232, 240), (253, 244, 248), (222, 190, 204), (138, 54, 90)),
     "fashion":       ((204, 220, 234), (232, 240, 247), (244, 248, 252), (190, 204, 220), (60, 80, 110)),
 }
 
@@ -59,7 +60,7 @@ def build(p, out):
     # title block (top)
     y = 120
     f_k = m.font("segoeuib.ttf", 30)
-    kick = {"kpop-skincare": "K-BEAUTY PICK", "wonyoungism": "WONYOUNGISM", "fashion": "SOFT GIRL OUTFIT", "lip-makeup": "VIRAL LIP PICK", "glow-up": "GLOW-UP PICK", "hair-care": "HAIR CARE PICK", "fragrance": "PARFUM VIRAL", "body-care": "BODY CARE VIRAL", "sunscreen": "SUNSCREEN VIRAL"}[p["category"]]
+    kick = {"kpop-skincare": "K-BEAUTY PICK", "wonyoungism": "WONYOUNGISM", "fashion": "SOFT GIRL OUTFIT", "lip-makeup": "VIRAL LIP PICK", "glow-up": "GLOW-UP PICK", "hair-care": "HAIR CARE PICK", "fragrance": "PARFUM VIRAL", "body-care": "BODY CARE VIRAL", "sunscreen": "SUNSCREEN VIRAL", "eye-makeup": "EYE MAKEUP VIRAL"}[p["category"]]
     d.text(((W - d.textlength(kick, font=f_k)) / 2, y), kick, font=f_k, fill=ink)
     y += 60
     f_t = m.font("segoeuib.ttf", 70)
@@ -70,8 +71,8 @@ def build(p, out):
     bg = podium(bg, sc, W // 2, pod_top, pod_w, depth, height)
     path = ROOT / f"assets/raw/{raw}.jpg"
     im = m.photo_card(path, crop) if nocut else m.cutout(path, crop=crop)
-    im.thumbnail((700, 760))
     base = pod_top + depth // 2 + 30
+    im.thumbnail((700, min(760, base - y - 24)))
     # contact shadow
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(sh).ellipse([W // 2 - im.width // 2 + 10, base - 16, W // 2 + im.width // 2 - 10, base + 24], fill=(60, 40, 40, 110))
