@@ -54,6 +54,10 @@ JOBS = {
     46: ("46_1", "PINKFLASH Liquid Eyeliner Waterproof Black E01", [0.0, 0.1, 0.38, 1.0], True),
     47: ("47_1", "FOCALLURE Waterproof Long-Lasting Eyebrow Pencil", [0.0, 0.0, 0.42, 1.0], True),
     48: ("48_0", "DAZZLE ME Lock & Wing! Duo Eyeliner", [0.05, 0.1, 0.45, 0.95], True),
+    49: ("fm49_1", "MAKE OVER Hydrastay Prismatic Glass Cushion", [0.125, 0.25, 0.68, 0.74], True),
+    50: ("fm50_1", "MAKE OVER Powerstay Sync Matte Cushion", [0.13, 0.37, 0.68, 0.9], True),
+    51: ("fm51_0", "ESQA Flawless Liquid Concealer", [0.17, 0.14, 0.5, 0.88], True),
+    52: ("fm52_1", "ESQA Wonder Crush Liquid Blush", [0.115, 0.18, 0.5, 0.88], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

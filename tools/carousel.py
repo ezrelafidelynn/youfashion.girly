@@ -45,6 +45,9 @@ CAROUSELS = [
     {"slug": "viral-eye-makeup", "palette": "rose", "kicker": "VIRAL DI SHOPEE",
      "title": "Eye makeup viral buat tatapan mata cantik", "sub": "barenbliss · PINKFLASH · FOCALLURE · DAZZLE ME",
      "products": [45, 46, 48, 47]},
+    {"slug": "viral-face-makeup", "palette": "orchid", "kicker": "VIRAL DI SHOPEE",
+     "title": "Base makeup viral buat kulit glowing", "sub": "MAKE OVER · ESQA",
+     "products": [49, 50, 51, 52]},
 ]
 
 
