@@ -58,6 +58,10 @@ JOBS = {
     50: ("fm50_1", "MAKE OVER Powerstay Sync Matte Cushion", [0.13, 0.37, 0.68, 0.9], True),
     51: ("fm51_0", "ESQA Flawless Liquid Concealer", [0.17, 0.14, 0.5, 0.88], True),
     52: ("fm52_1", "ESQA Wonder Crush Liquid Blush", [0.115, 0.18, 0.5, 0.88], True),
+    53: ("cl53_1", "Scora Succinic Acid Hydra Calm Cleanser", [0.06, 0.05, 0.43, 0.97], True),
+    54: ("cl54_0", "Glad2Glow Facial Wash All Series", [0.03, 0.22, 0.97, 0.8], True),
+    55: ("cl55_0", "EMINA Gelato Cleanser", [0.0, 0.3, 0.5, 0.9], True),
+    56: ("cl56_0", "WARDAH Facial Wash All Series", [0.03, 0.25, 0.97, 0.98], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

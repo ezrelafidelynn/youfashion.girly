@@ -48,6 +48,9 @@ CAROUSELS = [
     {"slug": "viral-face-makeup", "palette": "orchid", "kicker": "VIRAL DI SHOPEE",
      "title": "Base makeup viral buat kulit glowing", "sub": "MAKE OVER · ESQA",
      "products": [49, 50, 51, 52]},
+    {"slug": "viral-face-wash", "palette": "mint", "kicker": "VIRAL DI SHOPEE",
+     "title": "Facial wash viral buat muka bersih seharian", "sub": "Scora · Glad2Glow · EMINA · Wardah",
+     "products": [53, 54, 55, 56]},
 ]
 
 
