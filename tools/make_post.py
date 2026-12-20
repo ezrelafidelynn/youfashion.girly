@@ -24,9 +24,10 @@ PALETTES = {  # soft, simple, never yellow
     "rose":     ((252, 226, 236), (246, 236, 246), (150, 58, 96)),
     "orchid":   ((240, 226, 250), (250, 238, 246), (112, 66, 140)),
     "mint":     ((222, 244, 236), (240, 251, 246), (34, 104, 84)),
+    "dustrose": ((242, 224, 226), (251, 241, 242), (124, 70, 80)),
     "sky":      ((226, 236, 248), (246, 238, 246), (64, 84, 128)),
 }
-CAT_PALETTE = {"kpop-skincare": "blush", "wonyoungism": "lavender", "fashion": "sky", "lip-makeup": "mauve", "glow-up": "sage", "hair-care": "coral", "fragrance": "lavender", "body-care": "aqua", "sunscreen": "periwinkle", "eye-makeup": "rose", "face-makeup": "orchid", "cleanser": "mint"}
+CAT_PALETTE = {"kpop-skincare": "blush", "wonyoungism": "lavender", "fashion": "sky", "lip-makeup": "mauve", "glow-up": "sage", "hair-care": "coral", "fragrance": "lavender", "body-care": "aqua", "sunscreen": "periwinkle", "eye-makeup": "rose", "face-makeup": "orchid", "cleanser": "mint", "hijab": "dustrose"}
 
 
 def font(name, size):

@@ -62,6 +62,10 @@ JOBS = {
     54: ("cl54_0", "Glad2Glow Facial Wash All Series", [0.03, 0.22, 0.97, 0.8], True),
     55: ("cl55_0", "EMINA Gelato Cleanser", [0.0, 0.3, 0.5, 0.9], True),
     56: ("cl56_0", "WARDAH Facial Wash All Series", [0.03, 0.25, 0.97, 0.98], True),
+    57: ("hj57_1", "KENAN Dzevada Instan Bergo Daily Hijab", None, True),
+    58: ("hj58_1", "KENAN Tirany Hijab Segitiga Instan", None, True),
+    59: ("hj59_2", "Kalisha Saira Hijab Bergo Instan Bandana", None, True),
+    60: ("hj60_2", "Kalisha x Mima Vanya Hijab Bergo Instan", None, True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 
