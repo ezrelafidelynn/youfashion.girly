@@ -66,6 +66,10 @@ JOBS = {
     58: ("hj58_1", "KENAN Tirany Hijab Segitiga Instan", None, True),
     59: ("hj59_2", "Kalisha Saira Hijab Bergo Instan Bandana", None, True),
     60: ("hj60_2", "Kalisha x Mima Vanya Hijab Bergo Instan", None, True),
+    61: ("61_0", "Cetaphil Moisturizing Cream 100g", [0.36, 0.26, 0.66, 0.88], True),
+    62: ("62_1", "SKIN1004 Centella Soothing Cream 75ml", [0.33, 0.37, 0.69, 0.95], True),
+    63: ("63_clean", "Skin Game Kind Watery Moisturizer", [0.17, 0.275, 0.315, 0.825], True),
+    64: ("64_1", "Hanasui Ceramide Probiotics Moisturizer Gel", [0.08, 0.34, 0.44, 0.97], True),
     14: ("14_1", "Elavoz Lara crop tee is THAT GIRL", [0, 0, 1, 0.8], True),
 }
 

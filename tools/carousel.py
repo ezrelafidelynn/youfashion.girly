@@ -54,6 +54,9 @@ CAROUSELS = [
     {"slug": "viral-hijab", "palette": "dustrose", "kicker": "VIRAL DI SHOPEE",
      "title": "Hijab instan viral, tinggal pakai langsung rapi", "sub": "KENAN · Kalisha",
      "products": [57, 58, 59, 60]},
+    {"slug": "viral-moisturizer", "palette": "peony", "kicker": "VIRAL DI SHOPEE",
+     "title": "Moisturizer viral buat jaga skin barrier", "sub": "Cetaphil · SKIN1004 · Skin Game · Hanasui",
+     "products": [61, 62, 63, 64]},
 ]
 
 

@@ -22,6 +22,7 @@ SCENES = {  # wall top, wall bottom, podium top, podium side, ink
     "face-makeup":   ((232, 214, 244), (244, 232, 250), (250, 244, 252), (212, 192, 226), (108, 62, 138)),
     "cleanser":      ((214, 240, 228), (232, 248, 240), (244, 252, 248), (178, 218, 202), (30, 98, 78)),
     "hijab":         ((238, 214, 218), (250, 234, 236), (253, 245, 246), (222, 192, 198), (122, 62, 74)),
+    "moisturizer":   ((240, 212, 232), (250, 234, 246), (253, 245, 251), (220, 190, 212), (128, 56, 112)),
     "fashion":       ((204, 220, 234), (232, 240, 247), (244, 248, 252), (190, 204, 220), (60, 80, 110)),
 }
 
@@ -63,7 +64,7 @@ def build(p, out):
     # title block (top)
     y = 120
     f_k = m.font("segoeuib.ttf", 30)
-    kick = {"kpop-skincare": "K-BEAUTY PICK", "wonyoungism": "WONYOUNGISM", "fashion": "SOFT GIRL OUTFIT", "lip-makeup": "VIRAL LIP PICK", "glow-up": "GLOW-UP PICK", "hair-care": "HAIR CARE PICK", "fragrance": "PARFUM VIRAL", "body-care": "BODY CARE VIRAL", "sunscreen": "SUNSCREEN VIRAL", "eye-makeup": "EYE MAKEUP VIRAL", "face-makeup": "FACE MAKEUP VIRAL", "cleanser": "FACE WASH VIRAL", "hijab": "HIJAB INSTAN VIRAL"}[p["category"]]
+    kick = {"kpop-skincare": "K-BEAUTY PICK", "wonyoungism": "WONYOUNGISM", "fashion": "SOFT GIRL OUTFIT", "lip-makeup": "VIRAL LIP PICK", "glow-up": "GLOW-UP PICK", "hair-care": "HAIR CARE PICK", "fragrance": "PARFUM VIRAL", "body-care": "BODY CARE VIRAL", "sunscreen": "SUNSCREEN VIRAL", "eye-makeup": "EYE MAKEUP VIRAL", "face-makeup": "FACE MAKEUP VIRAL", "cleanser": "FACE WASH VIRAL", "hijab": "HIJAB INSTAN VIRAL", "moisturizer": "MOISTURIZER VIRAL"}[p["category"]]
     d.text(((W - d.textlength(kick, font=f_k)) / 2, y), kick, font=f_k, fill=ink)
     y += 60
     f_t = m.font("segoeuib.ttf", 70)
